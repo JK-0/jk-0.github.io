@@ -36,3 +36,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v3 # defaults to ./_site
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Default is 600000 (10 min). Several deploys stalled with the
+          # deployment stuck server-side in "in_progress" and the action
+          # aborting at its own timeout, so give the Pages backend 30 min
+          # before giving up.
+          timeout: 1800000
