@@ -6,6 +6,7 @@ import nexight from "../../Assets/Projects/nexight.svg";
 import involab from "../../Assets/Projects/involab.svg";
 import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
+import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
 
 function Projects() {
   return (
@@ -59,6 +60,16 @@ function Projects() {
               description="An open-source, real-time shared notepad: open a link, type, and every device with it sees the text live. Written in Rust, compiled to WebAssembly and running on Cloudflare Workers with one Durable Object (WebSockets + SQLite) per note, with auto-save and 7-day cleanup, all on the free plan."
               ghLink="https://github.com/JK-0/livepad"
               demoLink="https://livepad.dev/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={hivaladvisors}
+              isBlog={false}
+              title="HiVal Advisors"
+              description="Website for HiVal Advisors, a financial advisory firm: service pages, team, and PDF research Insights with previews generated automatically from each upload, managed through the Django admin. Runs on Google Cloud Run with Cloud Storage and Neon Postgres for about $0 a month, with all settings and secrets in environment variables."
+              ghLink="https://github.com/JK-0/hivaladvisors.com"
+              demoLink="https://hivaladvisors.com/"
             />
           </Col>
         </Row>
