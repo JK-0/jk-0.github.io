@@ -1,0 +1,3 @@
+# Portfolio source build artifacts (the built site is copied to the repo root)
+source/node_modules/
+source/build/

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="LivePad">
+  <defs>
+    <linearGradient id="lp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1244"/>
+      <stop offset="1" stop-color="#0c0513"/>
+    </linearGradient>
+    <linearGradient id="lp-ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084f5"/>
+      <stop offset="1" stop-color="#8a4fd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#lp-bg)"/>
+  <g stroke="#c084f5" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <rect x="520" y="70" width="110" height="140" rx="12"/>
+    <rect x="660" y="150" width="90" height="120" rx="12"/>
+    <rect x="560" y="250" width="70" height="110" rx="10"/>
+    <line x1="630" y1="140" x2="660" y2="200"/>
+    <line x1="595" y1="210" x2="595" y2="250"/>
+    <line x1="705" y1="270" x2="630" y2="305"/>
+  </g>
+  <g transform="translate(64,150)">
+    <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#lp-ac)"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">L</text>
+  </g>
+  <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">LivePad</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Real-Time Shared Notepad</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Rust · WebAssembly · Cloudflare Workers · Durable Objects</text>
+</svg>

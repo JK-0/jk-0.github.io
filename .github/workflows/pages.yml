@@ -1,8 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Serves the static files on this branch via the GitHub Actions Pages pipeline
-# (no Jekyll / legacy build). Runs when the portfolio CI pushes a new build here,
-# or manually via "Run workflow".
+# Serves the built site (the files at the root of this branch) via the GitHub
+# Actions Pages pipeline (no Jekyll). The React source lives in source/ and is
+# not published; build it with `npm run deploy` inside source/ and commit.
+# Runs on every push to main, or manually via "Run workflow".
 
 on:
   push:
@@ -30,7 +31,8 @@ jobs:
       - name: Stage site files (exclude repo/CI metadata)
         run: |
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' ./ _site/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' \
+            --exclude='source' --exclude='.gitignore' --exclude='README.md' ./ _site/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3 # defaults to ./_site
