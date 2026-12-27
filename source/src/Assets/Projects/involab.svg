@@ -22,6 +22,6 @@
     <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">I</text>
   </g>
   <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">InvoLab</text>
-  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Invoicing &amp; Billing SaaS</text>
-  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Django · DRF · Docker · Cloud Run</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Open-Source Invoicing SaaS</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Django · WeasyPrint · MCP · Cloud Run</text>
 </svg>

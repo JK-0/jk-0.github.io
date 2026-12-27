@@ -35,8 +35,8 @@ function Projects() {
               imgPath={involab}
               isBlog={false}
               title="InvoLab"
-              description="A Django/DRF invoicing and billing SaaS — invoice generation, client management and payments — containerized with Docker and shipped to Google Cloud Run through a CI/CD pipeline."
-              ghLink="https://github.com/jk-0"
+              description="An open-source invoicing SaaS: PDF invoices (WeasyPrint), passwordless email login, client payments through Stripe and PayPal, a REST API, an MCP server and an AI assistant. Built with Django and deployed on Google Cloud Run with scale-to-zero, Neon Postgres and Backblaze B2, so it runs for $0 a month in infrastructure."
+              ghLink="https://github.com/JK-0/involab"
               demoLink="https://involab.io/"
             />
           </Col>
