@@ -21,6 +21,7 @@ Personal portfolio of **Jignesh Kotadiya**, software engineer: projects, skills 
 | **Nexara** | AI-powered freelance marketplace with AI matching and milestone-based escrow payments | Django REST Framework, Google Cloud Run | [nexara.work](https://nexara.work/) |
 | **LivePad** | Open-source real-time shared notepad: open a link, type, and every device sees it live | Rust, WebAssembly, Cloudflare Workers, Durable Objects | [livepad.dev](https://livepad.dev/) · [code](https://github.com/JK-0/livepad) |
 | **HiVal Advisors** | Website for a financial advisory firm, with PDF research Insights and automatic previews | Django, Google Cloud Run, Cloud Storage, Neon | [hivaladvisors.com](https://hivaladvisors.com/) · [code](https://github.com/JK-0/hivaladvisors.com) |
+| **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging, EKS production, IRSA, cert-manager, manually-gated pipelines | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 
 Several of these run on serverless free tiers for about **$0 a month**; each repository's README explains its cloud architecture and costs.
 

@@ -7,6 +7,7 @@ import involab from "../../Assets/Projects/involab.svg";
 import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
+import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
 
 function Projects() {
   return (
@@ -70,6 +71,15 @@ function Projects() {
               description="Website for HiVal Advisors, a financial advisory firm: service pages, team, and PDF research Insights with previews generated automatically from each upload, managed through the Django admin. Runs on Google Cloud Run with Cloud Storage and Neon Postgres for about $0 a month, with all settings and secrets in environment variables."
               ghLink="https://github.com/JK-0/hivaladvisors.com"
               demoLink="https://hivaladvisors.com/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={awseksinfra}
+              isBlog={false}
+              title="AWS EKS Infra"
+              description="Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging and EKS production. Modular VPC/EKS/IAM Terraform, IRSA instead of static credentials, cert-manager for automated TLS, and manually-gated workflow_dispatch pipelines for every deploy."
+              ghLink="https://github.com/JK-0/aws-eks-terraform-cicd"
             />
           </Col>
         </Row>
