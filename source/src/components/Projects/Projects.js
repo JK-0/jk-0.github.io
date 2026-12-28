@@ -8,6 +8,7 @@ import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
 import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
+import awshybridsaas from "../../Assets/Projects/awshybridsaas.svg";
 
 function Projects() {
   return (
@@ -26,8 +27,8 @@ function Projects() {
               imgPath={nexight}
               isBlog={false}
               title="Nexight"
-              description="AI-agent analytics platform. I build autonomous LLM agents with LangGraph/LangChain and RAG pipelines over vector databases that turn raw data into actionable insight, served by a Python backend deployed on Azure Container Apps."
-              ghLink="https://github.com/jk-0"
+              description="An open-source AI chat for your data: ask in plain English, and LangGraph agents write and run SQL, search your documents with RAG, or call tools through an MCP server covering 14 services. Built with Django and HTMX, and deployed on Azure Container Apps with scale-to-zero and Neon Postgres."
+              ghLink="https://github.com/JK-0/nexight.run"
               demoLink="https://nexight.run/"
             />
           </Col>
@@ -80,6 +81,15 @@ function Projects() {
               title="AWS EKS Infra"
               description="Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging and EKS production. Modular VPC/EKS/IAM Terraform, IRSA instead of static credentials, cert-manager for automated TLS, and manually-gated workflow_dispatch pipelines for every deploy."
               ghLink="https://github.com/JK-0/aws-eks-terraform-cicd"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={awshybridsaas}
+              isBlog={false}
+              title="AWS Hybrid SaaS Blueprint"
+              description="A Terraform blueprint for running a small SaaS on AWS: a stateful API on EC2 and RDS PostgreSQL, serverless SSR sites on Lambda, and staging and production from the same code. Includes keyless GitHub Actions deploys through OIDC, alarms, backups and a budget. Generalised from an architecture that runs in production."
+              ghLink="https://github.com/JK-0/aws-hybrid-saas-blueprint"
             />
           </Col>
         </Row>

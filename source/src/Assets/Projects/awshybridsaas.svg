@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="AWS Hybrid SaaS">
+  <defs>
+    <linearGradient id="ah-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1244"/>
+      <stop offset="1" stop-color="#0c0513"/>
+    </linearGradient>
+    <linearGradient id="ah-ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084f5"/>
+      <stop offset="1" stop-color="#8a4fd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ah-bg)"/>
+  <g stroke="#c084f5" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <circle cx="640" cy="80" r="26"/>
+    <line x1="622" y1="99" x2="578" y2="140"/>
+    <line x1="658" y1="99" x2="702" y2="140"/>
+    <rect x="532" y="140" width="92" height="30" rx="7"/>
+    <rect x="532" y="178" width="92" height="30" rx="7"/>
+    <circle cx="548" cy="155" r="4"/>
+    <circle cx="548" cy="193" r="4"/>
+    <rect x="668" y="140" width="68" height="68" rx="14"/>
+    <path d="M688 158 L696 158 L716 192 M702 170 L688 192"/>
+    <line x1="578" y1="208" x2="578" y2="290"/>
+    <ellipse cx="578" cy="302" rx="40" ry="12"/>
+    <path d="M538 302 V346 A40 12 0 0 0 618 346 V302"/>
+  </g>
+  <g transform="translate(64,150)">
+    <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#ah-ac)"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">A</text>
+  </g>
+  <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">AWS Hybrid SaaS</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Terraform Blueprint for SaaS</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Terraform · EC2 · Lambda · RDS · AWS</text>
+</svg>
