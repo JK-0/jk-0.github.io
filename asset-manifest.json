@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.89490385.css",
-    "main.js": "/static/js/main.12e12eda.js",
+    "main.js": "/static/js/main.015aedb4.js",
     "static/js/787.d16e9580.chunk.js": "/static/js/787.d16e9580.chunk.js",
     "static/media/JK_Resume_2026.pdf": "/static/media/JK_Resume_2026.880e9c851f3e7977855d.pdf",
     "static/media/home-main.svg": "/static/media/home-main.541f8179af8209ce03ccf2178fe62dbf.svg",
@@ -13,6 +13,7 @@
     "static/media/awshybridsaas.svg": "/static/media/awshybridsaas.4a8e1bd3dabe951ddc318c3ff02e71fd.svg",
     "static/media/azureserverless.svg": "/static/media/azureserverless.b08b46ffc3befb1aac2deaa791cf7137.svg",
     "static/media/awseksinfra.svg": "/static/media/awseksinfra.4547ebd5f5284baf9362db7eff5bb2d6.svg",
+    "static/media/gcpserverless.svg": "/static/media/gcpserverless.60e34db317c856a8fd37fb30cff37416.svg",
     "static/media/livepad.svg": "/static/media/livepad.2b40cb7b2575b426936fb83402d7e889.svg",
     "static/media/nexara.svg": "/static/media/nexara.95e9e52730b0b25a2b8a9814c199ad58.svg",
     "static/media/hivaladvisors.svg": "/static/media/hivaladvisors.804b0fcf9b787e2c22b27bbde3de751d.svg",
@@ -20,11 +21,11 @@
     "static/media/nexight.svg": "/static/media/nexight.6981678c1e373f4095a524e65ed9b3be.svg",
     "static/media/logo-jignesh.svg": "/static/media/logo-jignesh.78334117f459649c6f58333bff690c89.svg",
     "main.89490385.css.map": "/static/css/main.89490385.css.map",
-    "main.12e12eda.js.map": "/static/js/main.12e12eda.js.map",
+    "main.015aedb4.js.map": "/static/js/main.015aedb4.js.map",
     "787.d16e9580.chunk.js.map": "/static/js/787.d16e9580.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.89490385.css",
-    "static/js/main.12e12eda.js"
+    "static/js/main.015aedb4.js"
   ]
 }

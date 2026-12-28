@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="GCP Serverless">
+  <defs>
+    <linearGradient id="gc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1244"/>
+      <stop offset="1" stop-color="#0c0513"/>
+    </linearGradient>
+    <linearGradient id="gc-ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084f5"/>
+      <stop offset="1" stop-color="#8a4fd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#gc-bg)"/>
+  <g stroke="#c084f5" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <polygon points="628,60 680,90 680,150 628,180 576,150 576,90"/>
+    <path d="M606 98 L640 120 L606 142 M626 98 L660 120 L626 142"/>
+    <line x1="596" y1="162" x2="566" y2="214"/>
+    <line x1="628" y1="180" x2="628" y2="214"/>
+    <line x1="660" y1="162" x2="690" y2="214"/>
+    <rect x="544" y="290" width="48" height="42" rx="8"/>
+    <rect x="608" y="290" width="48" height="42" rx="8"/>
+    <rect x="672" y="290" width="48" height="42" rx="8" stroke-dasharray="6 5"/>
+  </g>
+  <g transform="translate(64,150)">
+    <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#gc-ac)"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">G</text>
+  </g>
+  <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">GCP Serverless</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Terraform Blueprint for SaaS</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Terraform · Cloud Run · Secret Manager · GCP</text>
+</svg>

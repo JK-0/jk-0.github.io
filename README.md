@@ -24,6 +24,7 @@ Personal portfolio of **Jignesh Kotadiya**, software engineer: projects, skills 
 | **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging, EKS production, IRSA, cert-manager, manually-gated pipelines | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 | **AWS Hybrid SaaS Blueprint** | Terraform for a small SaaS on AWS: a stateful API on EC2 and RDS, serverless SSR sites on Lambda, staging and production, keyless deploys | Terraform, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-hybrid-saas-blueprint) |
 | **Azure Serverless SaaS Blueprint** | Terraform for a small SaaS on Azure Container Apps: scale to zero, scheduled jobs, keyless deploys, and a guard that stops apps before the free allowance runs out | Terraform, Azure, GitHub Actions, Python | [code](https://github.com/JK-0/azure-serverless-saas-blueprint) |
+| **GCP Serverless SaaS Blueprint** | Terraform for a small SaaS on Google Cloud Run: scale to zero, Secret Manager, keyless GitHub deploys, and usage tracking against the free allowance | Terraform, Google Cloud, GitHub Actions, Python | [code](https://github.com/JK-0/gcp-serverless-saas-blueprint) |
 
 Several of these run on serverless free tiers for about **$0 a month**; each repository's README explains its cloud architecture and costs.
 
