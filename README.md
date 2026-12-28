@@ -23,6 +23,7 @@ Personal portfolio of **Jignesh Kotadiya**, software engineer: projects, skills 
 | **HiVal Advisors** | Website for a financial advisory firm, with PDF research Insights and automatic previews | Django, Google Cloud Run, Cloud Storage, Neon | [hivaladvisors.com](https://hivaladvisors.com/) · [code](https://github.com/JK-0/hivaladvisors.com) |
 | **AWS EKS Infra** | Terraform + GitHub Actions infrastructure for a two-environment AWS platform: EC2 staging, EKS production, IRSA, cert-manager, manually-gated pipelines | Terraform, Kubernetes, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-eks-terraform-cicd) |
 | **AWS Hybrid SaaS Blueprint** | Terraform for a small SaaS on AWS: a stateful API on EC2 and RDS, serverless SSR sites on Lambda, staging and production, keyless deploys | Terraform, AWS, GitHub Actions | [code](https://github.com/JK-0/aws-hybrid-saas-blueprint) |
+| **Azure Serverless SaaS Blueprint** | Terraform for a small SaaS on Azure Container Apps: scale to zero, scheduled jobs, keyless deploys, and a guard that stops apps before the free allowance runs out | Terraform, Azure, GitHub Actions, Python | [code](https://github.com/JK-0/azure-serverless-saas-blueprint) |
 
 Several of these run on serverless free tiers for about **$0 a month**; each repository's README explains its cloud architecture and costs.
 

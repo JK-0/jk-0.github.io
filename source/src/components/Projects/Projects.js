@@ -9,6 +9,7 @@ import livepad from "../../Assets/Projects/livepad.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
 import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
 import awshybridsaas from "../../Assets/Projects/awshybridsaas.svg";
+import azureserverless from "../../Assets/Projects/azureserverless.svg";
 
 function Projects() {
   return (
@@ -90,6 +91,15 @@ function Projects() {
               title="AWS Hybrid SaaS Blueprint"
               description="A Terraform blueprint for running a small SaaS on AWS: a stateful API on EC2 and RDS PostgreSQL, serverless SSR sites on Lambda, and staging and production from the same code. Includes keyless GitHub Actions deploys through OIDC, alarms, backups and a budget. Generalised from an architecture that runs in production."
               ghLink="https://github.com/JK-0/aws-hybrid-saas-blueprint"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={azureserverless}
+              isBlog={false}
+              title="Azure Serverless SaaS Blueprint"
+              description="A Terraform blueprint for running a small SaaS on Azure Container Apps within the monthly free allowance. Apps scale to zero, GitHub Actions deploys without stored passwords through OIDC, and a Python guard measures live usage and stops the apps before the allowance runs out. Includes scheduled jobs, custom domains, a budget and alerts."
+              ghLink="https://github.com/JK-0/azure-serverless-saas-blueprint"
             />
           </Col>
         </Row>
