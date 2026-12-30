@@ -7,6 +7,7 @@ import involab from "../../Assets/Projects/involab.svg";
 import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
+import itmanstudio from "../../Assets/Projects/itmanstudio.svg";
 import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
 import awshybridsaas from "../../Assets/Projects/awshybridsaas.svg";
 import azureserverless from "../../Assets/Projects/azureserverless.svg";
@@ -74,6 +75,15 @@ function Projects() {
               description="Website for HiVal Advisors, a financial advisory firm: service pages, team, and PDF research Insights with previews generated automatically from each upload, managed through the Django admin. Runs on Google Cloud Run with Cloud Storage and Neon Postgres for about $0 a month, with all settings and secrets in environment variables."
               ghLink="https://github.com/JK-0/hivaladvisors.com"
               demoLink="https://hivaladvisors.com/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={itmanstudio}
+              isBlog={false}
+              title="ITMAN Studios"
+              description="Website for ITMAN Studios, a creative and technology studio: a responsive landing page with an animated portfolio showcase, case study lightbox and testimonials, in plain HTML, CSS and JavaScript. Images were cut from 41 MB to about 1 MB, and it runs in an nginx container on Google Cloud Run that scales to zero, with DNS on Cloudflare."
+              demoLink="https://itmanstudio.com/"
             />
           </Col>
           <Col md={4} className="project-card">
