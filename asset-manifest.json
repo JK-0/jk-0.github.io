@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.89490385.css",
-    "main.js": "/static/js/main.1f44750b.js",
+    "main.js": "/static/js/main.b2320a1d.js",
     "static/js/787.d16e9580.chunk.js": "/static/js/787.d16e9580.chunk.js",
     "static/media/JK_Resume_2026.pdf": "/static/media/JK_Resume_2026.880e9c851f3e7977855d.pdf",
     "static/media/home-main.svg": "/static/media/home-main.541f8179af8209ce03ccf2178fe62dbf.svg",
@@ -22,11 +22,11 @@
     "static/media/nexight.svg": "/static/media/nexight.6981678c1e373f4095a524e65ed9b3be.svg",
     "static/media/logo-jignesh.svg": "/static/media/logo-jignesh.78334117f459649c6f58333bff690c89.svg",
     "main.89490385.css.map": "/static/css/main.89490385.css.map",
-    "main.1f44750b.js.map": "/static/js/main.1f44750b.js.map",
+    "main.b2320a1d.js.map": "/static/js/main.b2320a1d.js.map",
     "787.d16e9580.chunk.js.map": "/static/js/787.d16e9580.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.89490385.css",
-    "static/js/main.1f44750b.js"
+    "static/js/main.b2320a1d.js"
   ]
 }

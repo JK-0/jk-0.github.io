@@ -83,7 +83,7 @@ function Projects() {
               isBlog={false}
               title="ITMAN Studios"
               description="Website for ITMAN Studios, a creative and technology studio: a responsive landing page with an animated portfolio showcase, case study lightbox and testimonials, in plain HTML, CSS and JavaScript. Images were cut from 41 MB to about 1 MB, and it runs in an nginx container on Google Cloud Run that scales to zero, with DNS on Cloudflare."
-              demoLink="https://itmanstudio.com/"
+              demoLink="https://itmanstudios.com/"
             />
           </Col>
           <Col md={4} className="project-card">
