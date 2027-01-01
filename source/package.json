@@ -20,7 +20,7 @@
     "og": "node scripts/generateOgImage.js",
     "build": "react-scripts build",
     "eject": "react-scripts eject",
-    "deploy": "react-scripts build && rm -rf ../static && cp -r build/. ../"
+    "deploy": "react-scripts build && cp build/index.html build/404.html && rm -rf ../static && cp -r build/. ../"
   },
   "browserslist": {
     "production": [

@@ -54,6 +54,7 @@ flowchart LR
 
 - **`source/`** holds the React code. That's where you edit.
 - **`npm run deploy`** builds the site and copies the build to the repo root.
+- **`404.html`** is a copy of `index.html`, made by `npm run deploy`. GitHub Pages serves it for addresses such as `/project`, so direct links and refreshes work.
 - **On every push to `main`,** the `pages.yml` workflow publishes the root to GitHub Pages. `source/`, this README and `.gitignore` aren't published.
 
 Hosting on GitHub Pages is free.
