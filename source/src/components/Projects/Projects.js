@@ -73,7 +73,7 @@ function Projects() {
               imgPath={bulbstack}
               isBlog={false}
               title="BulbStack"
-              description="An open-source Wi-Fi smart bulb, from chip to cloud: ESP32-C3 firmware in C, a control board PCB, FastAPI apps for customers and factory staff, and MQTT with a certificate for every bulb. Includes signed updates, a factory upload tool and Terraform for AWS. A working prototype in emulators, not yet a certified product."
+              description="An open-source starter kit for launching your own smart light brand: ESP32-C3 firmware in C, a control board PCB, FastAPI apps for customers and factory staff, and secure device setup with a certificate for every bulb over MQTT. Includes signed updates, a factory upload tool and Terraform for AWS. A working prototype in emulators, not yet a certified product."
               ghLink="https://github.com/JK-0/bulbstack"
             />
           </Col>
