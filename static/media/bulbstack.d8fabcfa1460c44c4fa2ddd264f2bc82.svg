@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="BulbStack">
+  <defs>
+    <linearGradient id="bs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1244"/>
+      <stop offset="1" stop-color="#0c0513"/>
+    </linearGradient>
+    <linearGradient id="bs-ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084f5"/>
+      <stop offset="1" stop-color="#8a4fd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bs-bg)"/>
+  <g stroke="#c084f5" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <path d="M602 190 C602 166 574 152 574 116 A56 56 0 0 1 686 116 C686 152 658 166 658 190 Z"/>
+    <path d="M614 190 V150 L602 128 M646 190 V150 L658 128"/>
+    <line x1="604" y1="202" x2="656" y2="202"/>
+    <line x1="608" y1="214" x2="652" y2="214"/>
+    <line x1="630" y1="36" x2="630" y2="14"/>
+    <line x1="550" y1="80" x2="530" y2="70"/>
+    <line x1="710" y1="80" x2="730" y2="70"/>
+    <line x1="630" y1="226" x2="630" y2="260"/>
+    <polygon points="630,260 720,290 630,320 540,290"/>
+    <path d="M540 312 L630 342 L720 312 M540 334 L630 364 L720 334"/>
+  </g>
+  <g transform="translate(64,150)">
+    <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#bs-ac)"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">B</text>
+  </g>
+  <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">BulbStack</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Open-Source Smart Bulb Platform</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">ESP32-C3 · C · FastAPI · MQTT · Terraform · KiCad</text>
+</svg>

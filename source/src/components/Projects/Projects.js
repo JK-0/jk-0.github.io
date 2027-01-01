@@ -6,6 +6,7 @@ import nexight from "../../Assets/Projects/nexight.svg";
 import involab from "../../Assets/Projects/involab.svg";
 import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
+import bulbstack from "../../Assets/Projects/bulbstack.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
 import itmanstudio from "../../Assets/Projects/itmanstudio.svg";
 import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
@@ -65,6 +66,15 @@ function Projects() {
               description="An open-source, real-time shared notepad: open a link, type, and every device with it sees the text live. Written in Rust, compiled to WebAssembly and running on Cloudflare Workers with one Durable Object (WebSockets + SQLite) per note, with auto-save and 7-day cleanup, all on the free plan."
               ghLink="https://github.com/JK-0/livepad"
               demoLink="https://livepad.dev/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={bulbstack}
+              isBlog={false}
+              title="BulbStack"
+              description="An open-source Wi-Fi smart bulb, from chip to cloud: ESP32-C3 firmware in C, a control board PCB, FastAPI apps for customers and factory staff, and MQTT with a certificate for every bulb. Includes signed updates, a factory upload tool and Terraform for AWS. A working prototype in emulators, not yet a certified product."
+              ghLink="https://github.com/JK-0/bulbstack"
             />
           </Col>
           <Col md={4} className="project-card">
