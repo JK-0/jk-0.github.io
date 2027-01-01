@@ -21,6 +21,8 @@ import {
   SiKubernetes,
   SiTerraform,
   SiLinux,
+  SiEspressif,
+  SiMqtt,
 } from "react-icons/si";
 
 function Techstack() {
@@ -79,6 +81,12 @@ function Techstack() {
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <SiElastic />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiEspressif title="ESP32 (Espressif)" />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiMqtt title="MQTT" />
       </Col>
     </Row>
   );
