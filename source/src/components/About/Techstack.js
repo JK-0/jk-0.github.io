@@ -22,6 +22,7 @@ import {
   SiTerraform,
   SiLinux,
   SiEspressif,
+  SiRaspberrypi,
   SiMqtt,
 } from "react-icons/si";
 
@@ -84,6 +85,9 @@ function Techstack() {
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <SiEspressif title="ESP32 (Espressif)" />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiRaspberrypi title="Raspberry Pi" />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <SiMqtt title="MQTT" />
