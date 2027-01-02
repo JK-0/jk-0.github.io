@@ -7,6 +7,7 @@ import involab from "../../Assets/Projects/involab.svg";
 import nexara from "../../Assets/Projects/nexara.svg";
 import livepad from "../../Assets/Projects/livepad.svg";
 import bulbstack from "../../Assets/Projects/bulbstack.svg";
+import clapcurtain from "../../Assets/Projects/clapcurtain.svg";
 import hivaladvisors from "../../Assets/Projects/hivaladvisors.svg";
 import itmanstudio from "../../Assets/Projects/itmanstudio.svg";
 import awseksinfra from "../../Assets/Projects/awseksinfra.svg";
@@ -75,6 +76,15 @@ function Projects() {
               title="BulbStack"
               description="An open-source starter kit for launching your own smart light brand: ESP32-C3 firmware in C, a control board PCB, FastAPI apps for customers and factory staff, and secure device setup with a certificate for every bulb over MQTT. Includes signed updates, a factory upload tool and Terraform for AWS. A working prototype in emulators, not yet a certified product."
               ghLink="https://github.com/JK-0/bulbstack"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={clapcurtain}
+              isBlog={false}
+              title="Clap Curtain"
+              description="An open-source, clap-controlled curtain for the Raspberry Pi: clap twice to open or close it. Python and NumPy tell claps from speech and other sounds, and the motor is set to stop at the end switches, on a jam or if the program freezes. Works offline and stores no sound. Includes wiring and assembly diagrams and a priced parts list. Tested with simulated pins and recorded sounds, not yet on a real curtain."
+              ghLink="https://github.com/JK-0/clap-curtain"
             />
           </Col>
           <Col md={4} className="project-card">

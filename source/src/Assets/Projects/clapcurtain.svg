@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Clap Curtain">
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1244"/>
+      <stop offset="1" stop-color="#0c0513"/>
+    </linearGradient>
+    <linearGradient id="cc-ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084f5"/>
+      <stop offset="1" stop-color="#8a4fd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#cc-bg)"/>
+  <g stroke="#c084f5" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <rect x="490" y="62" width="270" height="10" rx="5"/>
+    <circle cx="506" cy="40" r="14"/>
+    <circle cx="744" cy="40" r="14"/>
+    <path d="M506 26 H744 M506 54 H744"/>
+    <path d="M500 72 V212 Q511 222 522 212 T544 212 T566 212 V72 M522 72 V212 M544 72 V212"/>
+    <path d="M684 72 V212 Q695 222 706 212 T728 212 T750 212 V72 M706 72 V212 M728 72 V212"/>
+    <path d="M590 142 H574 M582 134 L574 142 L582 150 M660 142 H676 M668 134 L676 142 L668 150"/>
+    <path d="M500 350 H560 L568 330 L580 372 L592 300 L604 390 L614 350 H646 L654 330 L666 372 L678 300 L690 390 L700 350 H760"/>
+  </g>
+  <g transform="translate(64,150)">
+    <rect x="0" y="0" width="56" height="56" rx="14" fill="url(#cc-ac)"/>
+    <text x="28" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0c0513" text-anchor="middle">C</text>
+  </g>
+  <text x="64" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Clap Curtain</text>
+  <text x="66" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500" fill="#c084f5">Clap Twice to Open the Curtain</text>
+  <text x="66" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b9a9cf">Raspberry Pi · Python · NumPy · systemd</text>
+</svg>
